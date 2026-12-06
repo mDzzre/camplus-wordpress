@@ -1,0 +1,23 @@
+# Données sensibles et fichiers propres à la machine
+app/public/wp-config.php
+conf/
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Caches et sauvegardes
+app/public/wp-content/cache/
+app/public/wp-content/upgrade/
+app/public/wp-content/backups/
+app/public/wp-content/ai1wm-backups/
+
+# Archive de rendu Eprel (trop lourde pour GitHub) et fichiers temporaires
+*.zip
+_a_supprimer/
+app/.envrc
+base-de-donnees.sql
+scripts-installation/
+GUIDE.md
+captures/
+app/public/camplus-kit/
